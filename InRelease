@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: edid-override
+Label: edid-override
+Suite: stable
+Codename: stable
+Architectures: all arm64 armhf
+Date: Wed, 09 Dec 2026 07:09:57 UTC
+MD5Sum:
+ 9e8ad1f6bbbfe41bd5f85fb28d705bf3 815 Packages
+ 461b0a675c375685f8e206bdd015475b 552 Packages.gz
+SHA256:
+ 9eea2a5441ab0d0828c32d78f9edafe8f82bc5f2fabc222b7d4fcf3ff6b3225e 815 Packages
+ e17ad1889dc983403f845b2e4d131c124bb68765a93fc9a2032e0b5e86f6c43d 552 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEbrMoY9qYhRpmbAoYnh4E1u/C+kYFAmsY/sUACgkQnh4E1u/C
++kZoMA/9HFxLI5N/2OS4G7WXzzotszphRB6NjwWndOmGiZSDvfbbZ9gYQHYETgtR
+YwJT6YOwR2LzT8cRCnJf8sTRHfKeCxIeC28rr6V9KMIvoKNiK9dWmj9W/mYt9dhW
+2fYT+/lnThzddQLHLmoe5Gd+GkJpgZxUDUaqb4NpzQ+vLpFPJtZucaf1ytDEkG3Q
+MTmaykIyNVdpWggJ5zc0B11eoLTXqtYDalpgnR0Bx3R81WTdhhpp7aL5yuDOdOM9
+voi7FppDB/ST6STDFJcf7HRBBNTfIidvNKkSW1PpXumJit5Kh8OXajCx11T9LqDk
+Did40e05VbqY92wBSdLsBL8UKezq7sDY8iJ3xfjCmi+3rtHp0AI+wJmlt7tvLdke
+EK31PuFt+UfQ3iVjQEfcOrYhhXnI01jLHjLOXuzM4CaeAgOx3Fu2xQayLOXniFk5
+WdLJ2r7tWjdTYA9K9LfXcEhzo+yYn3YU7aFc2rQrCG0o4tMSUmtL2qwmGDf+iS/g
+noEntvnFbHxwM2LdLI1Tnq8hPRPKnuq8CbRq4HHsxoPYcy2WKDixDyZyQ7t70GZv
+UOl+HxVE6C4zQuX4J7WYSxKXCxu1fIOAwSirK5xu7RrqGC28AD8TJb9VZc6LM1xk
+4MzUnIPNKUdqTvzy1jVcRE8lgHyzoNvXICdkEU6M/ysuJM+Fl6o=
+=Xjc+
+-----END PGP SIGNATURE-----

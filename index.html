@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDID Override Tool apt repo</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:32px auto;padding:0 16px;line-height:1.55;color:#1b1f27}code,pre{font-family:Menlo,monospace;background:#f2f3f5;border-radius:4px}pre{padding:10px;overflow-x:auto}code{padding:0 3px}</style></head><body>
+<h1>EDID Override Tool</h1>
+<p>Apt repository for Raspberry Pi OS (Bookworm, Wayland / labwc). Fixes the wrong EDID of CL07 / CL10 HDMI touch screens (ED-MONITOR-101C) and sets the on-screen keyboard size.</p>
+<h2>Install (one command)</h2>
+<pre>curl -fsSL https://thegotgithub.github.io/edid-override-apt/install.sh | sudo EDID_SCREEN=10.1 EDID_KEYBOARD=L bash
+sudo reboot</pre>
+<p><code>EDID_SCREEN</code>: <code>10.1</code> or <code>7</code> (leave out to set it later from the desktop icon). <code>EDID_KEYBOARD</code>: <code>real</code>, <code>M</code>, <code>L</code>, <code>XL</code>.</p>
+<h2>Manual setup</h2>
+<pre>curl -fsSL https://thegotgithub.github.io/edid-override-apt/KEY.gpg | sudo tee /usr/share/keyrings/edid-override.gpg &gt;/dev/null
+echo "deb [signed-by=/usr/share/keyrings/edid-override.gpg] https://thegotgithub.github.io/edid-override-apt ./" | sudo tee /etc/apt/sources.list.d/edid-override.list
+sudo apt update
+sudo EDID_SCREEN=10.1 apt install edid-override-tool</pre>
+<h2>Update / remove</h2>
+<pre>sudo apt update &amp;&amp; sudo apt upgrade
+sudo apt remove edid-override-tool</pre>
+<p>Signing key fingerprint: <code>6EB3 2863 DA98 851A 666C 0A18 9E1E 04D6 EFC2 FA46</code></p>
+</body></html>
