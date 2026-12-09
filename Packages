@@ -15,3 +15,21 @@ Filename: ./edid-override-tool_2.3.1_all.deb
 Size: 11604
 MD5sum: 971437a1b57357cc8aa7ba52e68dcf9b
 SHA256: e782ec09e0a8a99e9fd2953f65d6be77d4f1cdd5603c5f9fcafa68cfaca75bfc
+
+Package: edid-override-tool
+Version: 2.3.2
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3, python3-tk, i2c-tools, initramfs-tools, sudo, libglib2.0-bin
+Recommends: edid-decode, zenity, squeekboard
+Maintainer: TheGotGithub <104858772+TheGotGithub@users.noreply.github.com>
+Description: EDID override for HDMI touch screens on Raspberry Pi
+ Touch-friendly GUI and CLI that writes a corrected EDID (real panel size,
+ manufacturer identity, HDMI audio kept) to /lib/firmware/edid, adds
+ drm.edid_firmware= to /boot/firmware/cmdline.txt and lets you choose the
+ reported size so the on-screen keyboard (squeekboard) is bigger.
+Filename: ./edid-override-tool_2.3.2_all.deb
+Size: 12280
+MD5sum: 5a5c34745121be31e385c79383786419
+SHA256: 8c68f4ed8c6571fadfe06ec9d4e59028d1bcfff849f26a86e44aaf4fc65ef13a
